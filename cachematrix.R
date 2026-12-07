@@ -1,3 +1,4 @@
+## new version 
 ## to calculate the inverse of a matrix
 ## and check the result
 
@@ -36,7 +37,7 @@ cacheSolve <- function(x, ...) {
   m
 }
 
-# check the results
+## check the results
 
 solve(matr)
 einhmatr <- matr %*% solve(matr)
